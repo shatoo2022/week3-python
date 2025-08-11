@@ -1,8 +1,5 @@
 # Python List Assignment
 
-## Student Name:
-**Aisha Muhammad Ibrahim**
-
 ### Instructions Followed:
 1. Created an empty list called `my_list`.
 2. Appended the elements 10, 20, 30, 40.
